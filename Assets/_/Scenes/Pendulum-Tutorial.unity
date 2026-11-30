@@ -5338,7 +5338,7 @@ GameObject:
   - component: {fileID: 281584630}
   - component: {fileID: 281584629}
   m_Layer: 5
-  m_Name: Autres
+  m_Name: History
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8064,7 +8064,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &685844136
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8477,7 +8477,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1659, y: 111}
+  m_AnchoredPosition: {x: -1659, y: 46.9}
   m_SizeDelta: {x: -77.44971, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &734956308
@@ -8500,7 +8500,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Certaines salles contiennent des p\xE9destals,  "
+  m_text: "Certaines salles contiennent des p\xE9destals.\n\nSur ces p\xE9destals,
+    se reposent des objets. \n\nCes objets modifient les statistiques du Tintement:\nDommage,
+    Fr\xE9quence, Distance, Vitesse, Taille.\n\nIls peuvent aussi modifier les statistiques
+    de base de Cloche:\nPV Maximaux, Vitesse du Mouvement\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}
   m_sharedMaterial: {fileID: 1594568538762024597, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}
@@ -8804,12 +8807,12 @@ GameObject:
   - component: {fileID: 830625011}
   - component: {fileID: 830625010}
   m_Layer: 5
-  m_Name: Credits_Others
+  m_Name: Tutorial_History
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &830625010
 MonoBehaviour:
   m_ObjectHideFlags: 0
