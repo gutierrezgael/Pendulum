@@ -19172,6 +19172,14 @@ PrefabInstance:
       propertyPath: m_VersionIndex
       value: 224
       objectReference: {fileID: 0}
+    - target: {fileID: 3423002853192620917, guid: 8967bf79451c1844887396d59db97560, type: 3}
+      propertyPath: m_SelectedVertices.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3423002853192620917, guid: 8967bf79451c1844887396d59db97560, type: 3}
+      propertyPath: 'm_SelectedVertices.Array.data[0]'
+      value: 77
+      objectReference: {fileID: 0}
     - target: {fileID: 4318039776853438414, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: m_Name
       value: Pedestal
@@ -60994,6 +61002,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2499115390405085015, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.49
+      objectReference: {fileID: 0}
     - target: {fileID: 2516449662375167354, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -61134,6 +61146,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -15.7
       objectReference: {fileID: 0}
+    - target: {fileID: 5439592144271127833, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
+      propertyPath: scenePath
+      value: Assets/_/Scenes/Pendulum-FinalBoss.unity
+      objectReference: {fileID: 0}
+    - target: {fileID: 5439592144271127833, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
+      propertyPath: sceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: 2c78ff60b8765a7459d5a34d03e4eb9a, type: 3}
     - target: {fileID: 5959798612067874539, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
       propertyPath: m_LocalPosition.x
       value: -9
