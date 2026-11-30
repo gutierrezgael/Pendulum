@@ -293,28 +293,36 @@ PrefabInstance:
     m_TransformParent: {fileID: 3788970346485896304}
     m_Modifications:
     - target: {fileID: 5009834693729331121, guid: 0236c322dcdbeda41bdddaaa3662698a, type: 3}
+      propertyPath: playOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5009834693729331121, guid: 0236c322dcdbeda41bdddaaa3662698a, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5009834693729331121, guid: 0236c322dcdbeda41bdddaaa3662698a, type: 3}
       propertyPath: InitialModule.startColor.maxColor.b
-      value: 0.4660377
+      value: 0.5210751
       objectReference: {fileID: 0}
     - target: {fileID: 5009834693729331121, guid: 0236c322dcdbeda41bdddaaa3662698a, type: 3}
       propertyPath: InitialModule.startColor.maxColor.g
-      value: 1
+      value: 0.9622642
       objectReference: {fileID: 0}
     - target: {fileID: 5009834693729331121, guid: 0236c322dcdbeda41bdddaaa3662698a, type: 3}
       propertyPath: InitialModule.startColor.maxColor.r
-      value: 0.7784012
+      value: 0.53820866
       objectReference: {fileID: 0}
     - target: {fileID: 5009834693729331121, guid: 0236c322dcdbeda41bdddaaa3662698a, type: 3}
       propertyPath: ColorModule.gradient.maxGradient.key0.b
-      value: 0.46666667
+      value: 0.52156866
       objectReference: {fileID: 0}
     - target: {fileID: 5009834693729331121, guid: 0236c322dcdbeda41bdddaaa3662698a, type: 3}
       propertyPath: ColorModule.gradient.maxGradient.key0.g
-      value: 1
+      value: 0.9647059
       objectReference: {fileID: 0}
     - target: {fileID: 5009834693729331121, guid: 0236c322dcdbeda41bdddaaa3662698a, type: 3}
       propertyPath: ColorModule.gradient.maxGradient.key0.r
-      value: 0.7764706
+      value: 0.5411765
       objectReference: {fileID: 0}
     - target: {fileID: 6904701602984727373, guid: 0236c322dcdbeda41bdddaaa3662698a, type: 3}
       propertyPath: m_LocalPosition.x
