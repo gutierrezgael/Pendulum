@@ -67,7 +67,7 @@ public class EnemyShooter : MonoBehaviour
             if (box != null)
             {
                 Vector3 c = box.center; c.y = hitboxCenterY; box.center = c;
-                Vector3 s = box.size; s.y = hitboxHeight; box.size = s;
+                Vector3 s = box.size;   s.y = hitboxHeight;  box.size = s;
             }
         }
     }
@@ -93,7 +93,7 @@ public class EnemyShooter : MonoBehaviour
             snappedToPlayerHeight = true;
         }
 
-        // Chronomètre Cassé: frozen, and the shot timer waits too
+        // ChronomÃ¨tre CassÃ©: frozen, and the shot timer waits too
         if (EnemyChaser.IsFrozen)
         {
             nextShotTime += Time.deltaTime;

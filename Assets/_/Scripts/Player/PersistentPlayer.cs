@@ -31,6 +31,9 @@ public class PersistentPlayer : MonoBehaviour
         {
             PlayerUpgrades permanent = GetComponent<PlayerUpgrades>();
             if (permanent != null) permanent.Apply();
+
+            PlayerInventory inventory = GetComponent<PlayerInventory>();
+            if (inventory != null) inventory.StartRunWithFullHealth();
         }
         SceneManager.sceneLoaded += OnSceneLoaded;
     }
@@ -69,6 +72,11 @@ public class PersistentPlayer : MonoBehaviour
             newStats.bulletSpeed = oldStats.bulletSpeed;
             newStats.bulletSize = oldStats.bulletSize;
             newStats.range = oldStats.range;
+            newStats.bulletsPerShot = oldStats.bulletsPerShot;
+            newStats.spreadAngle = oldStats.spreadAngle;
+            newStats.poisonDamage = oldStats.poisonDamage;
+            newStats.poisonInterval = oldStats.poisonInterval;
+            newStats.poisonDuration = oldStats.poisonDuration;
         }
 
         ThirdPersonController oldMove = previous.GetComponentInChildren<ThirdPersonController>(true);

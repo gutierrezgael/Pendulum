@@ -21,6 +21,7 @@ public class PlayerInventory : MonoBehaviour
     ThirdPersonController controller;
     int bonusMaxHealth;
     int floorDamageBonus; // Syringe: lasts until the next floor
+    bool startFullHealth; // set for the first floor of a new run
     readonly List<GameObject> spawnedCompanions = new List<GameObject>();
 
     // Each active item keeps its own cooldown, so swapping items can't be used to skip it
@@ -37,6 +38,12 @@ public class PlayerInventory : MonoBehaviour
     public bool ActiveReady => activeItem != null && ActiveCooldownLeft <= 0f;
 
     public bool Has(ItemData item) => passives.Contains(item) || activeItem == item;
+
+    // A brand new run: the first floor starts with full health (maximum included)
+    public void StartRunWithFullHealth()
+    {
+        startFullHealth = true;
+    }
 
     // Permanent shop upgrade: raises the maximum HP of every floor of the run
     public void AddMaxHealthBonus(int amount)
@@ -79,10 +86,19 @@ public class PlayerInventory : MonoBehaviour
         }
 
         // Each floor has its own Health: give it the max HP earned so far
-        if (bonusMaxHealth != 0)
+        Health health = FindAnyObjectByType<Health>();
+        if (health != null)
         {
-            Health health = FindAnyObjectByType<Health>();
-            if (health != null) health.maximum += bonusMaxHealth;
+            if (bonusMaxHealth != 0) health.maximum += bonusMaxHealth;
+
+            // A new run starts with full health (both ways Health can start: from its own
+            // Start Value, or from the HP variable that follows the player between floors)
+            if (startFullHealth)
+            {
+                health.startValue = health.maximum;
+                if (health.variable != null) health.variable.RuntimeValue = health.maximum;
+                startFullHealth = false;
+            }
         }
     }
 
@@ -129,6 +145,8 @@ public class PlayerInventory : MonoBehaviour
             stats.bulletSpeed = Mathf.Max(3f,   stats.bulletSpeed + item.bulletSpeedBonus);
             stats.bulletSize  = Mathf.Max(0.1f, stats.bulletSize + item.bulletSizeBonus);
             stats.range       = Mathf.Max(3f,   stats.range + item.rangeBonus);
+            stats.bulletsPerShot = Mathf.Max(1, stats.bulletsPerShot + item.extraBulletsBonus);
+            stats.poisonDamage   = Mathf.Max(0, stats.poisonDamage + item.poisonBonus);
         }
 
         if (controller != null && item.moveSpeedBonus != 0f)

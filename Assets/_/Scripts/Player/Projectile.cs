@@ -9,6 +9,12 @@ public class Projectile : MonoBehaviour
     [Tooltip("Goes through enemies instead of disappearing (the Engrenage Perdu)")]
     public bool pierceEnemies = false;
 
+    [Header("Poison (set by PlayerShooter from Cloche's stats)")]
+    [Tooltip("Poison damage per tick. 0 = no poison.")]
+    public int poisonDamage = 0;
+    public float poisonInterval = 0.5f;
+    public float poisonDuration = 2f;
+
     [Header("Sprite")]
     [Tooltip("Child object with the SpriteRenderer. It always faces the camera. Set its scale to 1 divided by the bullet size at which the art should look native (3.33 for size 0.3).")]
     public Transform sprite;
@@ -28,7 +34,7 @@ public class Projectile : MonoBehaviour
         [Tooltip("1 = normal, 2 = an octave higher, 0.5 = an octave lower")]
         public float pitch;
     }
-
+    
     [Tooltip("Pitch of the shot depending on the bullet's size. The step with the biggest 'From Size' that fits is used.")]
     public SizePitch[] pitchBySize =
     {
@@ -75,6 +81,8 @@ public class Projectile : MonoBehaviour
     {
         float pitch = PitchFor(size);
 
+
+        // Option A: the Audio Source on this bullet
         ownSource = GetComponent<AudioSource>();
         if (ownSource == null) return;
 
@@ -180,6 +188,7 @@ public class Projectile : MonoBehaviour
         if (debugHits) Debug.Log($"Bullet hit enemy '{enemy.name}'");
 
         enemy.TakeDamage(damage);
+        if (poisonDamage > 0) enemy.ApplyPoison(poisonDamage, poisonInterval, poisonDuration);
         if (!pierceEnemies) Despawn();
     }
 }

@@ -3,10 +3,9 @@ using ColliderEventSystem;
 
 public enum ItemType { Passive, Active }
 
-// Internal only: used by the Item Pool to decide how often an item shows up. Never displayed in game.
 public enum Rarity { Common, Uncommon, Rare, Legendary }
 
-// New effects are added at the end so existing item assets keep their value
+
 public enum ActiveEffect { Heal, Blast, Gear, AreaDamage, FreezeEnemies, Syringe }
 
 [CreateAssetMenu(menuName = "Pendulum/Item", fileName = "NewItem")]
@@ -33,6 +32,10 @@ public class ItemData : ScriptableObject
     public int maxHealthBonus;
     [Tooltip("HP healed right when picked up")]
     public int healOnPickup;
+    [Tooltip("Extra bullets in each shot (1 = two bullets at a time)")]
+    public int extraBulletsBonus;
+    [Tooltip("Poison damage per tick given to Cloche's bullets (0 = none). One tick every 0.5 s for 2 s, set in PlayerStats.")]
+    public int poisonBonus;
     [Tooltip("Optional: a companion that appears on Cloche every time she enters a room (Junior). Needs the Junior script.")]
     public GameObject companionPrefab;
 

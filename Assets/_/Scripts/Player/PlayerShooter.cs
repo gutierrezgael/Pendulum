@@ -34,15 +34,30 @@ public class PlayerShooter : MonoBehaviour
         Plane aimPlane = new Plane(Vector3.up, shootPoint.position);
         Ray ray = cam.ScreenPointToRay(Mouse.current.position.ReadValue());
 
-        if (aimPlane.Raycast(ray, out float distance))
-        {
-            Vector3 target = ray.GetPoint(distance);
-            Vector3 direction = target - shootPoint.position;
-            direction.y = 0f;
-            direction.Normalize();
+        if (!aimPlane.Raycast(ray, out float distance)) return;
 
-            Projectile p = Instantiate(projectilePrefab, shootPoint.position, Quaternion.LookRotation(direction));
-            p.Launch(direction, stats.bulletSpeed, stats.bulletSize, stats.range, stats.damage);
+        Vector3 target = ray.GetPoint(distance);
+        Vector3 direction = target - shootPoint.position;
+        direction.y = 0f;
+        direction.Normalize();
+
+        // Several bullets: spread evenly across a fan centered on the mouse (like EnemyShooter)
+        int count = Mathf.Max(1, stats.bulletsPerShot);
+        for (int i = 0; i < count; i++)
+        {
+            float angle = count == 1
+                ? 0f
+                : Mathf.Lerp(-stats.spreadAngle * 0.5f, stats.spreadAngle * 0.5f, i / (float)(count - 1));
+            Vector3 bulletDirection = Quaternion.Euler(0f, angle, 0f) * direction;
+
+            Projectile p = Instantiate(projectilePrefab, shootPoint.position, Quaternion.LookRotation(bulletDirection));
+
+            // Poison comes from Cloche's stats (0 = none)
+            p.poisonDamage = stats.poisonDamage;
+            p.poisonInterval = stats.poisonInterval;
+            p.poisonDuration = stats.poisonDuration;
+
+            p.Launch(bulletDirection, stats.bulletSpeed, stats.bulletSize, stats.range, stats.damage);
         }
     }
 }
