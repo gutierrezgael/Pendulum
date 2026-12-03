@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: Ammoniac
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: Ammoniaque
-  description: "Votre Tintement est maintenant Empoisonn\xE9!"
-  icon: {fileID: 0}
+  description: "Votre Tintement est Empoisonn\xE9!"
+  icon: {fileID: 272540096, guid: 4a0bc2245cd282a48b8537017fbdfe76, type: 3}
   type: 0
-  rarity: 0
-  unlockedBy: {fileID: 0}
+  rarity: 2
+  unlockedBy: {fileID: 11400000, guid: b1e615f3f9b9c854bb30c5622f22236a, type: 2}
   damageBonus: 0
   fireRateBonus: 0
   bulletSpeedBonus: 0
@@ -27,7 +27,7 @@ MonoBehaviour:
   maxHealthBonus: 0
   healOnPickup: 0
   extraBulletsBonus: 0
-  poisonBonus: 0
+  poisonBonus: 1
   companionPrefab: {fileID: 0}
   activeEffect: 0
   cooldown: 20

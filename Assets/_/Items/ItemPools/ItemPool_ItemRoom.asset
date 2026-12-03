@@ -33,6 +33,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 1a0643eb63e6ac84c867c71053fe95fa, type: 2}
   - {fileID: 11400000, guid: 45b5706a7b863a94298b2bdd35820a82, type: 2}
   - {fileID: 11400000, guid: 9b48e8e7ed0ecd941ae4f903824d31c5, type: 2}
+  - {fileID: 11400000, guid: aa79cbaaf7e665b45a6d6a98cb3ab0d0, type: 2}
+  - {fileID: 11400000, guid: 8229e03e76c9ec14493c63e26b004c7a, type: 2}
+  - {fileID: 11400000, guid: 3d80e1a43b565fb429dda7b048e4eeae, type: 2}
   commonWeight: 35
   uncommonWeight: 30
   rareWeight: 20

@@ -18,7 +18,7 @@ MonoBehaviour:
     +PV'
   icon: {fileID: -1119221607, guid: fc3128dbcd6426e4da57ef96eee191a4, type: 3}
   type: 0
-  rarity: 1
+  rarity: 0
   unlockedBy: {fileID: 11400000, guid: 936c2729c984e5142a94cb1aeb85d423, type: 2}
   damageBonus: 0
   fireRateBonus: 0
@@ -27,7 +27,9 @@ MonoBehaviour:
   rangeBonus: 0
   moveSpeedBonus: 0
   maxHealthBonus: 5
-  healOnPickup: 0
+  healOnPickup: 5
+  extraBulletsBonus: 0
+  poisonBonus: 0
   companionPrefab: {fileID: 0}
   activeEffect: 0
   cooldown: 20

@@ -5879,7 +5879,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37285a9572f6ecb4bb661abbbbcd881f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopUpgrade
-  upgrade: {fileID: 11400000, guid: c30daf3e53e42934b9d12ada0c3e95ec, type: 2}
+  upgrade: {fileID: 11400000, guid: f66469df42fce8e4a99e3e5d935f98c9, type: 2}
   coins: {fileID: 1937527939}
   progressBar: {fileID: 269304756}
   progressFrames:
@@ -7334,7 +7334,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37285a9572f6ecb4bb661abbbbcd881f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopUpgrade
-  upgrade: {fileID: 11400000, guid: c30daf3e53e42934b9d12ada0c3e95ec, type: 2}
+  upgrade: {fileID: 11400000, guid: 06397444cb564f9478751e995a6dc718, type: 2}
   coins: {fileID: 1937527939}
   progressBar: {fileID: 1965393777}
   progressFrames:
@@ -8737,7 +8737,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 576940050, guid: 7987b2771e951a14cb813784a1585e65, type: 3}
+  m_Sprite: {fileID: 1089645294, guid: b6f896a45f4c9e04eabe439031e32024, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23344,7 +23344,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 576940050, guid: 7987b2771e951a14cb813784a1585e65, type: 3}
+  m_Sprite: {fileID: 272540096, guid: 4a0bc2245cd282a48b8537017fbdfe76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
