@@ -1,4 +1,5 @@
 using UnityEngine;
+using ColliderEventSystem;
 
 public enum ItemType { Passive, Active }
 
@@ -18,6 +19,8 @@ public class ItemData : ScriptableObject
     public ItemType type = ItemType.Passive;
     [Tooltip("Internal only (never shown in game): how often an item room offers it. The odds are set in the Item Pool.")]
     public Rarity rarity = Rarity.Common;
+    [Tooltip("Optional. Empty = always in the item pool. Otherwise the item only appears once this persistent variable is 1 or more (bought in the shop).")]
+    public IntVariable unlockedBy;
 
     [Header("Passive: added to the player's stats (negative = worse)")]
     public int damageBonus;

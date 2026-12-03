@@ -13,10 +13,11 @@ MonoBehaviour:
   m_Name: KingPotion
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: Potion du Roi Carillon
-  description: "Vous pouvez reg\xE9n\xE9rer\u202F5 PV par utilisation! "
+  description: "Vous pouvez reg\xE9n\xE9rer\u202F7 PV par utilisation! "
   icon: {fileID: -250456098, guid: ed8496f11ad57da458aa7e01176bc5cc, type: 3}
   type: 1
-  rarity: 3
+  rarity: 2
+  unlockedBy: {fileID: 11400000, guid: ea5c69b1800996c469e5b5114b0c4b6b, type: 2}
   damageBonus: 0
   fireRateBonus: 0
   bulletSpeedBonus: 0
@@ -27,8 +28,8 @@ MonoBehaviour:
   healOnPickup: 0
   companionPrefab: {fileID: 0}
   activeEffect: 0
-  cooldown: 25
-  effectAmount: 5
+  cooldown: 20
+  effectAmount: 7
   effectPrefab: {fileID: 0}
   radius: 0
   duration: 0
@@ -36,3 +37,5 @@ MonoBehaviour:
   projectileSpeed: 0
   projectileSize: 0
   projectileRange: 0
+  useSoundPrefab: {fileID: 0}
+  useSoundClip: {fileID: 0}

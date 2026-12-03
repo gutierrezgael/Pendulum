@@ -1353,7 +1353,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &108680279
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6842,7 +6842,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 25
+  m_text: 20
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}
   m_sharedMaterial: {fileID: 1594568538762024597, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}
@@ -7201,7 +7201,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Cl\xE9 de Remontoir"
+  m_text: Potion du Roi Carillon
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}
   m_sharedMaterial: {fileID: 1594568538762024597, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}
@@ -8993,7 +8993,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &753254716
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12590,7 +12590,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: +10 PV Maximaux.
+  m_text: +5 PV Maximaux.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}
   m_sharedMaterial: {fileID: 1594568538762024597, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}
@@ -14594,7 +14594,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37285a9572f6ecb4bb661abbbbcd881f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopUpgrade
-  upgrade: {fileID: 11400000, guid: c30daf3e53e42934b9d12ada0c3e95ec, type: 2}
+  upgrade: {fileID: 11400000, guid: 2145a508dd1e27a44922b82e80696af9, type: 2}
   coins: {fileID: 1937527939}
   progressBar: {fileID: 597953234}
   progressFrames:
@@ -15030,7 +15030,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37285a9572f6ecb4bb661abbbbcd881f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopUpgrade
-  upgrade: {fileID: 11400000, guid: c30daf3e53e42934b9d12ada0c3e95ec, type: 2}
+  upgrade: {fileID: 11400000, guid: 22e36435fc5249a4fb5233bc4bc48d82, type: 2}
   coins: {fileID: 1937527939}
   progressBar: {fileID: 1136631826}
   progressFrames:
@@ -20769,7 +20769,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 576940050, guid: 7987b2771e951a14cb813784a1585e65, type: 3}
+  m_Sprite: {fileID: -250456098, guid: ed8496f11ad57da458aa7e01176bc5cc, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -22680,7 +22680,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Tintement Auto-Guid\xE9."
+  m_text: "Reg\xE9n\xE8re 7 PV par utilisation."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}
   m_sharedMaterial: {fileID: 1594568538762024597, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}

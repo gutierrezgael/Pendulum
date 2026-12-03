@@ -7,10 +7,10 @@ public class ItemPool : ScriptableObject
     public List<ItemData> items = new List<ItemData>();
 
     [Header("Odds per rarity (higher = more often, 0 = never)")]
-    public float commonWeight = 35f;
-    public float uncommonWeight = 30f;
-    public float rareWeight = 20f;
-    public float legendaryWeight = 15f;
+    public float commonWeight = 60f;
+    public float uncommonWeight = 25f;
+    public float rareWeight = 12f;
+    public float legendaryWeight = 3f;
 
     const int RarityCount = 4;
 
@@ -18,10 +18,10 @@ public class ItemPool : ScriptableObject
     {
         switch ((Rarity)rarityIndex)
         {
-            case Rarity.Uncommon: return uncommonWeight;
-            case Rarity.Rare: return rareWeight;
+            case Rarity.Uncommon:  return uncommonWeight;
+            case Rarity.Rare:      return rareWeight;
             case Rarity.Legendary: return legendaryWeight;
-            default: return commonWeight;
+            default:               return commonWeight;
         }
     }
 
@@ -36,6 +36,7 @@ public class ItemPool : ScriptableObject
         foreach (ItemData item in items)
         {
             if (item == null) continue;
+            if (item.unlockedBy != null && item.unlockedBy.RuntimeValue < 1) continue; // not bought in the shop yet
             if (owned != null && owned.Has(item)) continue;
             if (exclude != null && exclude.Contains(item)) continue; // already on another pedestal
             byRarity[(int)item.rarity].Add(item);
