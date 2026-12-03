@@ -62330,8 +62330,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4243530246003086209, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
       propertyPath: actions.Array.size
-      value: 4
+      value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 4243530246003086209, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
+      propertyPath: 'actions.Array.data[0]'
+      value: 
+      objectReference: {fileID: 3938394657767540070}
+    - target: {fileID: 4243530246003086209, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
+      propertyPath: 'actions.Array.data[1]'
+      value: 
+      objectReference: {fileID: 3938394657767540069}
+    - target: {fileID: 4243530246003086209, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
+      propertyPath: 'actions.Array.data[2]'
+      value: 
+      objectReference: {fileID: 3938394657767540069}
     - target: {fileID: 4243530246003086209, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
       propertyPath: 'actions.Array.data[3]'
       value: 
@@ -62344,6 +62356,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -15.700001
       objectReference: {fileID: 0}
+    - target: {fileID: 5009567479230695666, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
+      propertyPath: targetVariable
+      value: 
+      objectReference: {fileID: 11400000, guid: bee3be1c3a573a041a70563ef5adcecd, type: 2}
     - target: {fileID: 5104879076409177738, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
       propertyPath: scenePath
       value: Assets/_/Scenes/Pendulum-Win-Demo.unity
@@ -62424,6 +62440,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -15.7
       objectReference: {fileID: 0}
+    - target: {fileID: 8279225058806809274, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
+      propertyPath: clearedVariable
+      value: 
+      objectReference: {fileID: 11400000, guid: bee3be1c3a573a041a70563ef5adcecd, type: 2}
     - target: {fileID: 8470867118137126290, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
       propertyPath: target
       value: 
@@ -63286,6 +63306,8 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6882536136828969447, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
+    - {fileID: 3101329798961234891, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
+    - {fileID: 3928698886339697030, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
     m_RemovedGameObjects:
     - {fileID: 7684445703372937336, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
     - {fileID: 5232713851045668758, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
@@ -63353,6 +63375,17 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &3938394657767540070 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 312092001946565861, guid: 876acea449893a745bd04e2089f4fb4f, type: 3}
+  m_PrefabInstance: {fileID: 3938394657767540066}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3938394657767540068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 873a92953f85f46ff828089ce0e82b46, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.TransformAction
 --- !u!1001 &7124981767801425542
 PrefabInstance:
   m_ObjectHideFlags: 0
