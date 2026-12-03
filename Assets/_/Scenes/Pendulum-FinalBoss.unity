@@ -10801,7 +10801,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4318039776853438414, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4733746874733821043, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: item
@@ -16217,7 +16217,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4318039776853438414, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4733746874733821043, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: item
@@ -16970,7 +16970,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4318039776853438414, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4733746874733821043, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: item
@@ -19605,7 +19605,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4318039776853438414, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4733746874733821043, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: item
@@ -20161,7 +20161,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4318039776853438414, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4733746874733821043, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: item
@@ -26823,7 +26823,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameOverHandler
   loseScene: Pendulum-Win
   delay: 0.5
-  healthVariable: {fileID: 11400000, guid: e99fd6bf73161874eb2336cde59d1a66, type: 2}
+  healthVariable: {fileID: 0}
   healthAfterReset: 100
 --- !u!4 &878007709
 Transform:
@@ -27896,7 +27896,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4318039776853438414, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4733746874733821043, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: item
@@ -36263,7 +36263,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4318039776853438414, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4733746874733821043, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: item
@@ -36344,7 +36344,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4318039776853438414, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4733746874733821043, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: item
@@ -44544,7 +44544,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4318039776853438414, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4733746874733821043, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: item
@@ -61066,7 +61066,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4318039776853438414, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4733746874733821043, guid: 8967bf79451c1844887396d59db97560, type: 3}
       propertyPath: item
