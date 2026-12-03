@@ -136,10 +136,12 @@ Licence    Public domain / GPL / OFL
   
   Forum Unity Discussions
   
-  Stack Overflow:
+  Stack Overflow
   
   Reddit
   
   Claude par Anthropic
+
+  Brackeys sur Youtube
   
  ### Tous les Assets supplémentaires(Sprites 2D, UI, Sons, Musique) ont été faits par moi, Gaël Gutierrez
