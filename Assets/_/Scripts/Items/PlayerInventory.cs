@@ -145,6 +145,8 @@ public class PlayerInventory : MonoBehaviour
             stats.bulletSpeed = Mathf.Max(3f,   stats.bulletSpeed + item.bulletSpeedBonus);
             stats.bulletSize  = Mathf.Max(0.1f, stats.bulletSize + item.bulletSizeBonus);
             stats.range       = Mathf.Max(3f,   stats.range + item.rangeBonus);
+            stats.bulletsPerShot = Mathf.Max(1, stats.bulletsPerShot + item.extraBulletsBonus);
+            stats.poisonDamage   = Mathf.Max(0, stats.poisonDamage + item.poisonBonus);
         }
 
         if (controller != null && item.moveSpeedBonus != 0f)

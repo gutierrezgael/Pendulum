@@ -72,6 +72,11 @@ public class PersistentPlayer : MonoBehaviour
             newStats.bulletSpeed = oldStats.bulletSpeed;
             newStats.bulletSize = oldStats.bulletSize;
             newStats.range = oldStats.range;
+            newStats.bulletsPerShot = oldStats.bulletsPerShot;
+            newStats.spreadAngle = oldStats.spreadAngle;
+            newStats.poisonDamage = oldStats.poisonDamage;
+            newStats.poisonInterval = oldStats.poisonInterval;
+            newStats.poisonDuration = oldStats.poisonDuration;
         }
 
         ThirdPersonController oldMove = previous.GetComponentInChildren<ThirdPersonController>(true);
