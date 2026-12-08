@@ -14309,10 +14309,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: UI
       objectReference: {fileID: 0}
-    - target: {fileID: 1947240501006510754, guid: 32783924f35f0274184830aeb9999889, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -881101597, guid: c251119573819054c8151834a84c8080, type: 3}
     - target: {fileID: 5258085820760159286, guid: 32783924f35f0274184830aeb9999889, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -36179,6 +36175,10 @@ PrefabInstance:
     - target: {fileID: 8175423256761210748, guid: b3c2e65940ab08548a171c5f4b1137fa, type: 3}
       propertyPath: m_Name
       value: LevelChanger
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175423256761210748, guid: b3c2e65940ab08548a171c5f4b1137fa, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8319666731381816915, guid: b3c2e65940ab08548a171c5f4b1137fa, type: 3}
       propertyPath: m_LocalPosition.x

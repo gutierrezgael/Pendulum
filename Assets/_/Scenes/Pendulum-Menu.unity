@@ -7265,7 +7265,7 @@ RectTransform:
   m_GameObject: {fileID: 956188839}
   m_LocalRotation: {x: 0.52767783, y: -0, z: -0, w: 0.8494446}
   m_LocalPosition: {x: 0, y: 0, z: 573}
-  m_LocalScale: {x: 3734.1375, y: 3734.1375, z: 3734.1375}
+  m_LocalScale: {x: 94996.46, y: 94996.46, z: 94996.46}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -12388,6 +12388,10 @@ PrefabInstance:
     - target: {fileID: 8175423256761210748, guid: b3c2e65940ab08548a171c5f4b1137fa, type: 3}
       propertyPath: m_Name
       value: LevelChanger
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175423256761210748, guid: b3c2e65940ab08548a171c5f4b1137fa, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8319666731381816915, guid: b3c2e65940ab08548a171c5f4b1137fa, type: 3}
       propertyPath: m_LocalPosition.x
