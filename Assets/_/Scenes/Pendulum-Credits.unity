@@ -13656,9 +13656,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "POLYGON - Sampler Pack - Art by Synty par Synty Studios\r\n\n\rInferno
-    World Free - Low Poly 3D Models par ithappy\r\n\r\nLow Poly Dungeons Lite par
-    JustCreate\r\n\r\nAsset Dark Stylized Castle Kit par Rambear\r\n"
+  m_text: "POLYGON - Sampler Pack - Art by Synty par Synty Studios\r\n\rInferno World
+    Free - Low Poly 3D Models par ithappy\r\n\r\nLow Poly Dungeons Lite par JustCreate\r\n\r\nAsset
+    Dark Stylized Castle Kit par Rambear\r\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}
   m_sharedMaterial: {fileID: 1594568538762024597, guid: 79c75ea5de5f8ae48b874e960cf13f1d, type: 2}
