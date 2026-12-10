@@ -3,9 +3,12 @@
 La descente de Cloche dans la tour horloge, récemment envahis par des Parasites.
 
 # Contrôles
-WASD ou flèches directionnelles:	Mouvement de Cloche .
+WASD ou flèches directionnelles:	Mouvement de Cloche.
+<br/>
 Espace: Tirer.
+
 Souris (Peut être maintenue): Utiliser un Objet tenu.
+<br/>
 
 # Crédits
 
